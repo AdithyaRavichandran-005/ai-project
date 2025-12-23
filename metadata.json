@@ -1,0 +1,8 @@
+{
+  "name": "TrendVision AI - Video Shopping Platform",
+  "description": "A modern video streaming platform that allows users to scan video frames using AI to detect clothes and instantly shop for them online.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
